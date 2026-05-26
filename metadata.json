@@ -1,0 +1,6 @@
+{
+  "name": "Cafeteria Online",
+  "description": "Website interativo para cafeteria com cardápio completo, filtros, carrinho de compras e realização de pedidos online com animações fluidas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
